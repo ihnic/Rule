@@ -1,6 +1,6 @@
-full:servd-anthropic-website.b-cdn.net
 full:http-intake.logs.us5.datadoghq.com
 full:o1158394.ingest.us.sentry.io
+full:servd-anthropic-website.b-cdn.net
 full:anthropic.com.cdn.cloudflare.net
 full:anthropic.auth0.com
 full:anthropic-com.ghost.io
