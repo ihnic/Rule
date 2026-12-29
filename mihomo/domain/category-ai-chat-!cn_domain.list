@@ -50,6 +50,7 @@ production-copilot-host-westus.webpubsub.azure.com
 production-openaicom-storage.azureedge.net
 robinfrontend-pa.googleapis.com
 servd-anthropic-website.b-cdn.net
+stitch.googleapis.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 +.agentclientprotocol.com
@@ -229,6 +230,7 @@ webchannel-alkalimakersuite-pa.clients6.google.com
 +.sider.ai
 +.sora.com
 +.spicywriter.com
++.stitch.google.com
 +.stitch.withgoogle.com
 +.suno.ai
 +.suno.com
